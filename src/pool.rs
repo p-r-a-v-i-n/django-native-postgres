@@ -18,7 +18,7 @@ pub(crate) struct PoolHandleConfig {
     pub(crate) session_reset: String,
 }
 
-#[pyclass(frozen, skip_from_py_object)]
+#[pyclass(frozen)]
 #[derive(Clone)]
 pub(crate) struct PoolHandle {
     pub(crate) id: u64,
