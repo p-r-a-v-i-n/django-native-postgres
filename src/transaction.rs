@@ -57,7 +57,7 @@ pub(crate) enum TransactionCommand {
     },
 }
 
-#[pyclass(frozen, skip_from_py_object)]
+#[pyclass(frozen)]
 #[derive(Clone)]
 pub(crate) struct TransactionHandle {
     process_id: u32,

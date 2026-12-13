@@ -44,7 +44,7 @@ pub(crate) struct QueryStreamFetchResult {
     pub(crate) exhausted: bool,
 }
 
-#[pyclass(frozen, skip_from_py_object)]
+#[pyclass(frozen)]
 #[derive(Clone)]
 pub(crate) struct QueryStreamHandle {
     process_id: u32,
