@@ -36,9 +36,9 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  MATURIN_VERSION: "v1.16.0"
+  MATURIN_VERSION: "v1.17.3"
   RUST_VERSION: "1.100.1"
-  UV_VERSION: "0.13.12"
+  UV_VERSION: "0.14.0"
 
 jobs:
   pull-request-wheel:
